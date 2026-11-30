@@ -9,10 +9,14 @@ A copy is at the [Internet Archive](https://archive.org/details/acesot-p).
 
 ## The window
 
+The window shows only the game's files; the options are pages of the **Game settings** menu. The window is
+520 pixels wide (at 100 % scaling) on every page, wider only where a page needs it (Key bindings); its
+height fits the page.
+
 * **Game files**
   * **Folder** (`--game-dir`): the folder with the installed game's files (default `Game` beside the
     launcher). The game writes its roster, preferences, films and `SIM.IN` / `SIM.OUT` there, so it must be
-    writable.
+    writable (not under Program Files; the field's tooltip says so).
   * **Program**: `aotp.exe` (default: beside the launcher).
   * The line below says what is missing (`INTRO.EXE`, `PS.EXE`, `AP.EXE`, `COMMON1.DYN`, `SHELL1.DYN`,
     `SIM1.DYN`, `SIM2.DYN`), or which release the files are from when they are not the CD-ROM version
@@ -20,19 +24,25 @@ A copy is at the [Internet Archive](https://archive.org/details/acesot-p).
     out until the folder holds the CD-ROM version's files and the program is there.
   * When the game's files are missing or from another release, clicking the warning sign opens the
     CD-ROM version 1.2 at the [Internet Archive](https://archive.org/details/acesot-p).
-* **Options**
-  * **Game speed** (`--frame-ticks`, default 16): timer ticks (236.7 a second) per simulator frame. Fewer
-    ticks make the world run faster; 16 is about real time at the default TIME SCALE, 8 is what the original
-    gives on a fast PC (about 1.45 times too fast, the TIME SCALE slider without effect).
-  * **Aspect** (`--aspect`): 4:3 as on a VGA monitor, or 1:1 square pixels.
-  * **Window size** (`--scale`) and **Start in full screen** (`--fullscreen`; Alt+Enter switches).
-  * **Sound**: off starts the game with `SDL_AUDIO_DRIVER=dummy`.
-* **Play** starts the game; the launcher stays open.
+* **Play** starts the game with the saved settings; the launcher stays open.
 
 ## Menus
 
 * **File**: **Preferences** (**Always on top** keeps the launcher above other windows) and **Exit**.
-* **Settings > Key Bindings** shows the game's keys in the window, in three groups (flying, weapons, views
+* **Game settings > Options** shows the game's options in the window:
+  * **Game speed** (`--frame-ticks`, default 16): timer ticks (236.7 a second) per simulator frame. Fewer
+    ticks make the world run faster; 16 is about real time at the default TIME SCALE, 8 is what the original
+    gives on a fast PC (about 1.45 times too fast, the TIME SCALE slider without effect).
+  * **Sound**: off starts the game with `SDL_AUDIO_DRIVER=dummy`.
+
+  **Apply** keeps them and goes back, **Cancel** (or Esc, on every Game settings page) goes back without
+  changing them. The Game settings menu is greyed out while a page is open.
+* **Game settings > Graphics** shows the display options in the window:
+  * **Aspect** (`--aspect`): 4:3 as on a VGA monitor, or 1:1 square pixels.
+  * **Window size** (`--scale`) and **Start in full screen** (`--fullscreen`; Alt+Enter switches).
+
+  **Apply** and **Cancel** as on Options.
+* **Game settings > Key bindings** shows the game's keys in the window, in three groups (flying, weapons, views
   and game). Click a key and press the new one ("Press new key"; Shift, Ctrl or Alt can be held with it,
   Esc cancels, **No key** leaves the action without one). A key already used by another action can be
   moved, leaving that one without a key. **Default** puts every key back, **Apply** keeps them and goes
@@ -66,7 +76,7 @@ itself is linked in.
 ## Files
 
 * `app.cpp`: the wxWidgets application.
-* `launcher.h`, `launcher.cpp`: the window, its menus, Preferences, Key Bindings and the About box.
+* `launcher.h`, `launcher.cpp`: the window, its menus, Preferences, the Options, Graphics and Key bindings pages and the About box.
 * `keys.h`, `keys.cpp`: the game's keys that can be changed, their names and the "Press new key" prompt
   (the game's own list is `src/keymap.c`).
 * `game.h`, `game.cpp`: the file checks and starting the game.

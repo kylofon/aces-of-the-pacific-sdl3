@@ -1,5 +1,5 @@
 #pragma once
-/* PORT: key bindings and the flaps up / flaps down keys (keymap.c; the launcher's Settings > Key Bindings).
+/* PORT: key bindings and the flaps up / flaps down keys (keymap.c; the launcher's Settings > Key bindings).
  * A key is an XT set-1 make code, KEYMAP_GREY = sent after an E0 prefix, with the modifiers held with it.
  * The flaps up / down keys reach AP as two scancodes no keyboard sends (no ASCII, no direction bits in its
  * tables), which controls_map turns into two new commands. */

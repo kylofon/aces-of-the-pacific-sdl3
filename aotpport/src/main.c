@@ -12,7 +12,7 @@
  *   --*-args       words put in front of the " -n<dir>\" tail of that program (e.g. --ap-args nlkle,
  *                  --intro-args -pi, --ps-args override)
  *   --keys         PORT: key bindings, "name=code,..." for the actions not on their default keys (the
- *                  launcher's Settings > Key Bindings; keymap.c). F lowers the flaps a step and Shift+F
+ *                  launcher's Settings > Key bindings; keymap.c). F lowers the flaps a step and Shift+F
  *                  raises them (the original's F cycles them)
  *   --check        load and verify the three executables (AP flattened), print a summary and exit;
  *                  with a path, also compare the flattened AP with that file (work/AP_flat.exe)

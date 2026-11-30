@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0
+
+- Launcher: the window shows only the game files and Play; Options, Graphics and Key bindings are pages of the Game settings menu, each with Apply and Cancel.
+- Torpedoes no longer always break on entering the water.
+
 ## 0.1.1
 
 - The CD-ROM version 1.2 is linked at the Internet Archive (https://archive.org/details/acesot-p) in the README and `HOW TO RUN.txt`; in the launcher, clicking the warning sign beside a missing-files or other-release note opens that page.

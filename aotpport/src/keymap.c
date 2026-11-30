@@ -1,4 +1,4 @@
-/* PORT: key bindings (the launcher's Settings > Key Bindings) and the flaps up / flaps down keys; not in
+/* PORT: key bindings (the launcher's Settings > Key bindings) and the flaps up / flaps down keys; not in
  * the original, which has fixed keys and one F key that cycles the flaps.
  *
  * Keys are XT set-1 make codes as host.c sends them (KEYMAP_GREY = sent after an E0 prefix) with the

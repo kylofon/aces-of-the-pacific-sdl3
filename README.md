@@ -42,8 +42,8 @@ one a folder holds.
    └── SDL3.dll and the other DLLs
    ```
 
-4. Run `Aces of the Pacific.exe`, choose your options and press **Play** (`aotp.exe` also starts on its own
-   with the defaults). If the launcher shows a warning, it says what is wrong with the `Game` folder; clicking
+4. Run `Aces of the Pacific.exe` and press **Play** (the options are in its **Game settings** menu; `aotp.exe`
+   also starts on its own with the defaults). If the launcher shows a warning, it says what is wrong with the `Game` folder; clicking
    the warning sign opens the Internet Archive's page.
 
 Keep the folder somewhere you can save files, such as Documents or the Desktop, not Program Files: **the game
@@ -62,15 +62,17 @@ copy if you want to keep your original folder untouched. If Windows says "Window
 
 ## The launcher
 
-`Aces of the Pacific.exe` starts the game with the options chosen in its window (`aotpport/launcher/README.md`):
+`Aces of the Pacific.exe` starts the game with the options chosen in it (`aotpport/launcher/README.md`). Its
+window shows only the game's files; the options are pages of the **Game settings** menu.
 
 * **Game files**: the game folder and `aotp.exe` (by default both beside the launcher). **Play** stays
   greyed out until the folder holds `INTRO.EXE`, `PS.EXE`, `AP.EXE` of the CD-ROM version 1.2 and the `.DYN`
   volumes.
-* **Game speed**: timer ticks per simulator frame (default 16, see below).
-* **Aspect** 4:3 or 1:1, **window size**, **full screen**, **sound** on or off.
-* Menus: **File** (Preferences with **Always on top**, Exit), **Settings > Key Bindings** (click a key, press
-  the new one; **Default**, **Apply**, **Cancel**) and **About**.
+* Menus: **File** (Preferences with **Always on top**, Exit), **Game settings** and **About**.
+* **Game settings > Options**: **game speed** (timer ticks per simulator frame, default 16, see below),
+  **sound** on or off; **Apply**, **Cancel**.
+* **Game settings > Graphics**: **aspect** 4:3 or 1:1, **window size**, **full screen**; **Apply**, **Cancel**.
+* **Game settings > Key bindings**: click a key, press the new one; **Default**, **Apply**, **Cancel**.
 
 Settings are remembered in `%APPDATA%\Aces of the Pacific\settings.ini`.
 
@@ -118,7 +120,7 @@ Leave out `-DAOTP_LAUNCHER=ON` to build only the game.
 | `--aspect 4:3\|1:1` | 4:3 (default) stretches the 200 lines to a 4:3 area as on a VGA monitor; 1:1 square pixels |
 | `--fullscreen` | Start in full screen |
 | `--frame-ticks N` | Game speed: timer ticks per simulator frame (default 16 ≈ real time; 8 = the original on a fast PC) |
-| `--keys NAME=CODE,...` | Changed keys (written by the launcher's Key Bindings) |
+| `--keys NAME=CODE,...` | Changed keys (written by the launcher's Key bindings) |
 | `--check` | Verify that the three executables load, then exit without opening a window |
 
 To run without sound, set the environment variable `SDL_AUDIO_DRIVER=dummy` (the launcher's Sound box does
@@ -132,7 +134,7 @@ joystick B, the four face buttons = the joystick buttons). The mouse is emulated
 simulator. The port adds:
 
 * F lowers the flaps a step and Shift+F raises them (the original's F cycles them).
-* The flight keys can be changed in the launcher (Settings > Key Bindings).
+* The flight keys can be changed in the launcher (Game settings > Key bindings).
 * Alt+Enter: full screen.
 
 ## Changes from the original
